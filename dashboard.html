@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>CloudConnect Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body class="dashboard-page">
+<nav class="nav"><div class="brand">☁ Cloud<span>Connect</span></div><div class="userbar"><span id="userEmail">Demo User</span><button id="logout" class="btn small ghost">Logout</button></div></nav>
+<main class="dash"><div class="eyebrow">CLOUD CONTROL CENTER</div><h1>Project Dashboard</h1><p class="muted">Manage application data and monitor your cloud integration.</p>
+<div class="dash-grid"><div class="dash-card"><small>DATABASE RECORDS</small><strong id="recordCount">0</strong><span>Firestore records</span></div><div class="dash-card"><small>STORAGE</small><strong>Ready</strong><span>Firebase Storage</span></div><div class="dash-card"><small>AUTHENTICATION</small><strong>Active</strong><span>Firebase Auth</span></div><div class="dash-card"><small>HOSTING</small><strong>Online</strong><span>Web deployment</span></div></div>
+<section class="panel"><div class="panel-title"><div><h2>Cloud Records</h2><p>Add sample records to demonstrate database operations.</p></div><button class="btn" id="addRecord">+ Add Record</button></div><div id="records" class="records"><div class="empty">No records yet. Add your first record.</div></div></section>
+<section class="panel"><div class="panel-title"><div><h2>File Storage</h2><p>Select a file to demonstrate cloud storage integration.</p></div><label class="btn">Choose File<input id="fileInput" type="file" hidden></label></div><div id="fileStatus" class="message"></div></section>
+</main><script src="script.js"></script></body></html>
